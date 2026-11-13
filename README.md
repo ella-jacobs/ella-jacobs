@@ -8,13 +8,13 @@ Computer science student at Dartmouth.
 
 - **[TaskLot](https://github.com/ella-jacobs/tasklot)**: a physical to-do list. Each toy car
   is a voice-recorded task and its parking space is its priority. Arduino Mega, six RFID
-  readers, local whisper.cpp transcription, Python, OpenSCAD.
+  readers, local whisper.cpp transcription, Python, OpenSCAD. Team course project.
 - **[agent-os](https://github.com/ella-jacobs/agent-os)**: a folder convention, slash commands
   and stdlib Python tools for running many projects with Claude Code. Markdown to-do lists
   become static HTML dashboards.
 - **[four-way-stop](https://github.com/ella-jacobs/four-way-stop)**: a TLA+ model of a
   four-way stop, checked with TLC. Yield-to-the-right deadlocks; a first-come ticket
-  tie-break fixes it.
+  tie-break fixes it. Pair course project.
 - **[pixel-vanity](https://github.com/ella-jacobs/pixel-vanity)**: a live, pixelated webcam
   makeup mirror that follows your features with on-device MediaPipe face tracking.
 - **[dorm-blueprint](https://github.com/ella-jacobs/dorm-blueprint)**: a to-scale dorm room

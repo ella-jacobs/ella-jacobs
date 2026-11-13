@@ -12,7 +12,7 @@ involved first:
 | Pin | Repo | Why it is here |
 |---|---|---|
 | 1 | `tasklot` | Hardware, firmware, a speech pipeline and CAD in one system; the strongest single project. |
-| 2 | `agent-os` | Developer tooling with an installer, a forgiving parser and 114 tests. |
+| 2 | `agent-os` | Developer tooling with an installer, a forgiving parser and more than 100 tests. |
 | 3 | `four-way-stop` | Formal verification (TLA+/TLC), with test models that prove the checks can fail. |
 | 4 | `pixel-vanity` | On-device computer vision in the browser, with careful failure handling. |
 | 5 | `dorm-blueprint` | Clean model/view split and versioned saves; a good live demo once deployed. |
