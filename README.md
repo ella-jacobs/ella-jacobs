@@ -1,9 +1,8 @@
 # Ella Jacobs
 
+Computer science student at Dartmouth.
 <!-- TODO(Ella): one or two sentences in your own words: who you are and what you like to build. Replace the stub below. -->
 **[Ella: write 1-2 sentences]**
-
-Computer science at Dartmouth.
 
 ## Projects
 
